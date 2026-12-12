@@ -1,1 +1,1 @@
-Esta es la versión actual 
+Se corrigió un error que impedía compartir varios archivos Y se agregó la gestión de temas de sonido dentro del mismo complemento
